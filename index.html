@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cheng Huang, Ph.D. Postdoctoral researcher at Washington University in St. Louis working on ophthalmology AI, medical imaging and Tibetan language AI.">
+  <meta name="author" content="Cheng Huang">
+  <title>Cheng Huang, Ph.D. - Washington University in St. Louis</title>
+  <link rel="icon" type="image/jpeg" href="Photo/kklt.jpg">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script>
+    /* 提前读取深色模式，避免闪烁 */
+    let savedTheme = null;
+    try { savedTheme = localStorage.getItem('theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme', savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    document.documentElement.classList.add('js');
+  </script>
+</head>
+
+<body>
+  <!-- ================== 顶部导航栏 ================== -->
+  <nav class="top-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <span class="nav-name"><span aria-hidden="true">🍊</span>Cheng Huang</span>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        Menu
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false">
+          <path d="m4 6 4 4 4-4" />
+        </svg>
+      </button>
+      <div class="nav-links" id="primary-navigation">
+        <a href="#about">Home</a>
+        <a href="#news">News</a>
+        <a href="#research-map">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#talks">Talks</a>
+        <a href="#service">Service</a>
+      </div>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Dark mode" aria-pressed="false"><svg class="ico-moon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/><path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/></svg><svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg></button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- ================== 个人信息 ================== -->
+    <div class="profile-body">
+      <div class="main-header-container" id="about">
+        <div class="profile-name">
+          <span class="name-en-center">Cheng Huang</span>
+          <span class="name-cn-center" lang="zh">( 黄成 )</span>
+        </div>
+        <div class="social-links-bar">
+          <a href="mailto:chehua@wustl.edu?subject=Hello" class="social-btn" aria-label="Email" title="Email"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg></a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ" class="social-btn" aria-label="Google Scholar" title="Google Scholar"><svg class="social-academic-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 40 384 432" width="20" height="20" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="nonzero" d="M 343.75868,106.66243 V 79.430205 L 363.52365,63.999997 H 149.63354 L 20.476345,176.2736 h 85.656075 c -0.15534,2.12494 -0.21914,4.04644 -0.21914,6.22563 0,20.84472 7.2192,38.08662 21.67203,51.86089 14.45284,13.79702 32.25124,20.64784 53.32651,20.64784 4.92319,0 9.75059,-0.36794 14.43842,-1.02419 -2.90722,6.50082 -4.37457,12.52302 -4.37457,18.14228 0,9.87526 4.49924,20.4304 13.46715,31.6418 -39.23377,2.6705 -68.06112,9.73264 -86.43702,21.16322 -10.53108,6.49907 -19.000207,14.70396 -25.390349,24.5311 -6.390569,9.89933 -9.577754,20.51525 -9.577754,31.9616 0,9.64822 2.062375,18.33611 6.21907,26.06233 4.156694,7.7263 9.577757,14.07047 16.312223,18.98408 6.71825,4.96781 14.46899,9.10088 23.219,12.46874 8.73429,3.34378 17.40643,5.71858 26.06106,7.06258 8.62707,1.34222 17.20471,1.9985 25.70579,1.9985 13.46887,0 26.95353,-1.73428 40.54711,-5.18707 13.56165,-3.48461 26.28022,-8.64143 38.17105,-15.4927 11.85935,-6.80488 21.51545,-16.0865 28.9219,-27.7183 7.39024,-11.67998 11.09457,-24.80499 11.09457,-39.33613 0,-11.01584 -2.24964,-21.03852 -6.7502,-30.14073 -4.46864,-9.07202 -9.93785,-16.54102 -16.45271,-22.34403 -6.5008,-5.81263 -12.99987,-11.15539 -19.51512,-15.9679 -6.50083,-4.84488 -12.00021,-9.75058 -16.46884,-14.8129 -4.4848,-5.04657 -6.73444,-10.05419 -6.73444,-14.98395 0,-4.92145 1.73422,-9.67183 5.21588,-14.26559 3.45451,-4.6095 7.67376,-9.04795 12.60967,-13.30571 4.93756,-4.24944 9.87523,-8.96788 14.79665,-14.13302 4.92147,-5.14719 9.14072,-11.82739 12.60971,-20.00822 3.48467,-8.17907 5.20318,-17.44489 5.20318,-27.75679 0,-13.4527 -2.54714,-24.46065 -7.54735,-33.31348 -0.59369,-1.02243 -1.21757,-1.80338 -1.87511,-3.02225 l 56.90745,-46.672136 v 17.118526 c -7.39373,0.92969 -6.62422,5.34582 -6.62422,10.6352 v 128.66719 c 0,5.95832 4.8751,10.83382 10.83386,10.83382 h 3.98869 c 5.95835,0 10.83386,-4.87506 10.83386,-10.83382 V 117.29282 c 0,-5.27669 0.77741,-9.68801 -6.56167,-10.63039 z M 236.39865,329.14114 c 1.14099,0.7503 3.7039,2.78075 7.7184,6.03838 4.0495,3.24319 6.797,5.69582 8.26567,7.41432 1.43851,1.66381 3.5792,4.16501 6.37617,7.54734 2.81268,3.3744 4.7184,6.30394 5.71853,8.73425 1.00016,2.4767 2.01603,5.46089 3.04636,8.94556 0.98567,3.44488 1.48486,6.97595 1.48486,10.56169 0,17.04813 -6.56338,29.68007 -19.65604,37.85915 -13.125,8.18083 -28.76651,12.27368 -46.93767,12.27368 -9.18709,0 -18.2031,-1.09289 -27.06247,-3.1951 -8.84322,-2.11665 -17.31192,-5.3362 -25.39035,-9.60185 -8.07846,-4.25771 -14.57754,-10.20337 -19.50072,-17.79659 -4.93764,-7.64012 -7.40645,-16.41464 -7.40645,-26.24962 0,-10.32022 2.79692,-19.28987 8.42233,-26.90588 5.59343,-7.62564 12.93774,-13.3919 22.03208,-17.3154 9.0624,-3.94582 18.24946,-6.74232 27.56166,-8.39827 9.31221,-1.7023 18.79679,-2.555 28.43842,-2.555 4.46862,0 7.93582,0.25115 10.40465,0.69607 0.45456,0.21918 3.03188,2.07025 7.73456,5.56326 4.70401,3.46237 7.62565,5.59519 8.75047,6.38401 z m -3.35823,-100.5779 c -7.40648,8.85938 -17.73454,13.2882 -30.95363,13.2882 -11.85933,0 -22.29766,-4.76482 -31.26554,-14.31195 -8.99984,-9.52309 -15.42235,-20.32803 -19.34408,-32.43061 -3.93752,-12.10871 -5.90585,-23.98423 -5.90585,-35.648 0,-13.6942 3.59542,-25.35184 10.7809,-34.97598 7.18727,-9.64952 17.49915,-14.48477 30.93786,-14.48477 11.87507,0 22.37423,5.03825 31.43704,15.15677 9.09434,10.08482 15.60961,21.41303 19.5169,33.96799 3.92176,12.5392 5.87345,24.52979 5.87345,35.98399 0,13.44658 -3.70256,24.60984 -11.07663,33.45436 z"/>
+            </svg></a>
+          <a href="https://github.com/CH-YellowOrange/" class="social-btn" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+          <a href="https://www.linkedin.com/in/aatrox-cheng/" class="social-btn" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a>
+        </div>
+      </div>
+      <div class="profile-bio">
+        <p class="bio-text">
+          I am a Senior Postdoctoral Research Fellow in the Department of Genetics, School of Medicine, at
+          <a href="https://washu.edu/"><img class="bio-crest" src="Work/wustl.png" width="20" height="20" alt="">Washington University in St. Louis</a>, advised by
+          <a class="bio-person" href="https://wshi83.github.io/">Prof. Wenqi Shi</a>.
+          I received my Ph.D. from <a href="https://www.smu.edu/"><img class="bio-crest" src="Education/smu.png" width="20" height="20" alt="">Southern Methodist University</a> in 2025, as
+          <strong>the first and currently the only person in the university's history to complete the program in just two years</strong>.
+          Before that, I earned my M.Sc. from <a href="https://www.cuhk.edu.hk/"><img class="bio-crest" src="Education/cuhk.png" width="20" height="20" alt="">the Chinese University of Hong Kong</a>
+          and my B.Eng. from the <a href="https://www.uestc.edu.cn/"><img class="bio-crest" src="Education/uestc.png" width="20" height="20" alt="">University of Electronic Science and Technology of China</a>.
+        </p>
+        <!-- 打字效果：改文字时，下面三处要一起改 -->
+        <div class="profile-tagline" id="profile-tagline">
+          <svg class="profile-tagline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><path d="M2 12s3.600-6.500 10-6.500S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span class="sr-only">I build multimodal AI for ophthalmology, finding biomarkers and writing clinical reports.</span>
+          <span class="profile-tagline-copy" aria-hidden="true">
+            <span class="profile-tagline-phrases">
+              <span class="profile-tagline-measure">I build multimodal AI for ophthalmology, <br class="profile-tagline-break">finding biomarkers and writing clinical reports.</span>
+              <span class="profile-tagline-text" id="profile-tagline-text">I build multimodal AI for ophthalmology, <br class="profile-tagline-break">finding <span class="profile-tagline-understanding">biomarkers</span> and writing <span class="profile-tagline-generation">clinical reports</span>.</span>
+            </span>
+          </span>
+          <button class="profile-tagline-toggle" id="profile-tagline-toggle" type="button" aria-label="Pause animated research tagline" title="Pause animation" hidden>
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><g class="tagline-pause"><rect x="4" y="3" width="2.5" height="10" rx=".5"/><rect x="9.5" y="3" width="2.5" height="10" rx=".5"/></g><path class="tagline-play" d="m5 3 8 5-8 5z"/></svg>
+          </button>
+        </div>
+        <section class="research-directions" aria-label="Recent research focus">
+          <p class="research-directions-label"><span aria-hidden="true">🔥</span> Recent Focus</p>
+          <article class="research-direction">
+            <details class="research-direction-disclosure">
+              <summary>
+                <span class="focus-heading"><svg class="research-direction-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.500"/><circle cx="5" cy="18" r="2.500"/><circle cx="18.500" cy="12" r="3"/><path d="m7.300 7 8.500 3.800M7.300 17l8.500-3.800"/></svg>Biomarker Knowledge Graphs<span class="focus-marker" aria-hidden="true"></span></span>
+                <span class="focus-intro">Linking signs on a fundus image to an explainable glaucoma diagnosis.</span>
+                <span class="focus-demo"><svg id="fig-kg" viewBox="0 0 320 86" role="img" aria-label="Schematic: fundus biomarkers connect to glaucoma risk"></svg></span>
+              </summary>
+              <p class="research-direction-note">See <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YFjsv_pBGBYC">GlaKG</a> (IEEE BIBM 2026) and its automated follow-up, <a href="https://arxiv.org/abs/2611.11258">Auto-GlaKG</a>.</p>
+            </details>
+          </article>
+          <article class="research-direction">
+            <details class="research-direction-disclosure">
+              <summary>
+                <span class="focus-heading"><svg class="research-direction-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V11M12 15 6.500 9.500V4M12 12l5.500-4V3M6.500 9.500 3 8M17.500 8 21 9"/></svg>Vessels Without Labels<span class="focus-marker" aria-hidden="true"></span></span>
+                <span class="focus-intro">Mapping retinal vessels in OCTA images with unsupervised learning.</span>
+                <span class="focus-demo"><svg id="fig-vessel" viewBox="0 0 320 86" role="img" aria-label="Schematic: a retinal vessel tree growing from the optic disc"></svg></span>
+              </summary>
+              <p class="research-direction-note">See <a href="https://arxiv.org/abs/2509.23617">BioVessel-Net and RetinaMix</a>, accepted by Scientific Reports.</p>
+            </details>
+          </article>
+        </section>
+      </div>
+      <div class="profile-photo-box">
+        <div class="avatar" id="avatar">
+          <img src="Photo/photo-1.jpg" alt="Portrait of Cheng Huang" width="951" height="951">
+          <a href="https://www.nasa.gov" class="nasa-badge" title="NASA" tabindex="-1"><img src="Work/NASA.png" alt="NASA"></a>
+        </div>
+        <div class="logos"><a href="https://www.uestc.edu.cn" title="UESTC"><img src="Education/uestc.png" alt="UESTC" /></a><a href="https://www.tsinghua.edu.cn" title="Tsinghua University"><img src="Work/thu.png" alt="Tsinghua University" /></a><a href="https://www.cuhk.edu.hk" title="CUHK"><img src="Education/cuhk.png" alt="CUHK" /></a><a href="https://www.smu.edu" title="SMU"><img src="Education/smu.png" alt="SMU" /></a><a href="https://www.utsouthwestern.edu" title="UT Southwestern"><img src="Work/UTSW.png" alt="UT Southwestern" /></a><a href="https://washu.edu/" title="WashU"><img src="Work/wustl.png" alt="WashU" /></a></div>
+      </div>
+    </div>
+
+    <!-- ================== 新闻：在对应年份的列表最上面加一条 <li> ==================
+         新的一年：复制一个 news-year-group，并在上面加一个年份按钮 -->
+    <section class="section-card" aria-labelledby="news">
+      <div class="news-header" data-section-tone="mist">
+        <h2 class="section-title" id="news">News</h2>
+        <button type="button" class="btn-show-more" onclick="toggleNews()" id="news-toggle-btn" aria-expanded="false" aria-controls="news-archive" hidden>Show More</button>
+      </div>
+      <div class="news-year-filters" role="group" aria-label="Filter news by year" hidden>
+        <button type="button" class="news-year-filter" data-news-year="all" aria-pressed="true" aria-controls="news-archive">LATEST</button>
+        <button type="button" class="news-year-filter" data-news-year="2026" aria-pressed="false" aria-controls="news-archive">2026</button>
+        <button type="button" class="news-year-filter" data-news-year="2025" aria-pressed="false" aria-controls="news-archive">2025</button>
+        <button type="button" class="news-year-filter" data-news-year="2024" aria-pressed="false" aria-controls="news-archive">2024</button>
+        <button type="button" class="news-year-filter" data-news-year="2023" aria-pressed="false" aria-controls="news-archive">2023</button>
+        <button type="button" class="news-year-filter" data-news-year="2022" aria-pressed="false" aria-controls="news-archive">2022</button>
+        <button type="button" class="news-year-filter" data-news-year="2021" aria-pressed="false" aria-controls="news-archive">2021</button>
+        <button type="button" class="news-year-filter" data-news-year="2020" aria-pressed="false" aria-controls="news-archive">2020</button>
+      </div>
+      <p class="sr-only" id="news-filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      <div id="news-archive">
+        <section class="news-year-group" data-news-group="2026" aria-labelledby="news-year-2026">
+          <h3 class="news-year-heading" id="news-year-2026" hidden>2026</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2026/12]</span><span class="news-content">🔥 1 paper was accepted by Scientific Reports!</span></li>
+            <li><span class="news-date">[2026/11]</span><span class="news-content">1 paper was accepted by SPIE!</span></li>
+            <li><span class="news-date">[2026/09]</span><span class="news-content">🔥 1 paper was accepted by IEEE BIBM 2026!</span></li>
+            <li><span class="news-date">[2026/08]</span><span class="news-content">🔥 1 paper was accepted by EMNLP 2026 (Findings)!</span></li>
+            <li><span class="news-date">[2026/07]</span><span class="news-content">🥳 Our paper <strong>"Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System"</strong> won the <a href="https://embc.embs.org/2026/best-paper-award/" target="_blank"><strong>Best Paper Award</strong></a> at IEEE 48th EMBC 2026!</span></li>
+            <li><span class="news-date">[2026/07]</span><span class="news-content">📰 My work <strong>"GlaBoost: A Multimodal Structured Framework for Glaucoma Risk Stratification"</strong> was featured by <a href="https://www.machinebrief.com/news/glaboost-the-ai-model-revolutionizing-glaucoma-detection-vior" target="_blank"><strong>Machine Brief</strong></a>: "GlaBoost: The AI Model Revolutionizing Glaucoma Detection"!</span></li>
+            <li><span class="news-date">[2026/05]</span><span class="news-content">2 papers were accepted by IEEE PRAI!</span></li>
+            <li><span class="news-date">[2026/04]</span><span class="news-content">🔥 3 papers were accepted by IEEE 48th EMBC!</span></li>
+            <li><span class="news-date">[2026/01]</span><span class="news-content">🔥 1 paper was accepted by IEEE 51st ICASSP!</span></li>
+            <li><span class="news-date">[2026/01]</span><span class="news-content">📰 Our work <strong>"Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System"</strong> was featured by <a href="https://scholarcompass.net/articles/1426" target="_blank"><strong>Scholar Compass</strong></a> (Japan)!</span></li>
+            <li><span class="news-date">[2026/01]</span><span class="news-content">1 paper was accepted by BNNIO 2026!</span></li>
+          </ul>
+        </section>
+        <section class="news-year-group" data-news-group="2025" aria-labelledby="news-year-2025">
+          <h3 class="news-year-heading" id="news-year-2025" hidden>2025</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2025/11]</span><span class="news-content">🥳 I successfully defended Ph.D. dissertation.</span></li>
+            <li><span class="news-date">[2025/11]</span><span class="news-content">🥳 I have been nominated to attend the Nobel Prize and its conference!</span></li>
+            <li><span class="news-date">[2025/10]</span><span class="news-content">🔥 We have just released the survey: <a href="https://arxiv.org/abs/2510.19144">Tibetan Language and AI: A Comprehensive Survey of Resources, Methods and Challenges</a>.</span></li>
+            <li><span class="news-date">[2025/09]</span><span class="news-content">1 paper was accepted by IEEE 25th BIBE!</span></li>
+            <li><span class="news-date">[2025/08]</span><span class="news-content">🚀 1 paper was accepted by EMNLP 2025!</span></li>
+            <li><span class="news-date">[2025/07]</span><span class="news-content">🔥 1 paper was accepted by ICONIP 2025!</span></li>
+            <li><span class="news-date">[2025/05]</span><span class="news-content">🥳 I was selected as <strong>the outstanding graduate student</strong> of the Department of Computer Science!</span></li>
+            <li><span class="news-date">[2025/05]</span><span class="news-content">🥳 I passed my mid-term PhD defense!</span></li>
+            <li><span class="news-date">[2025/04]</span><span class="news-content">🔥 2 papers are accepted by IEEE 47th EMBC</span></li>
+            <li><span class="news-date">[2025/03]</span><span class="news-content">1 paper is accepted by IEEE Journal of Systems Engineering and Electronics!</span></li>
+          </ul>
+        </section>
+        <section class="news-year-group" data-news-group="2024" aria-labelledby="news-year-2024">
+          <h3 class="news-year-heading" id="news-year-2024" hidden>2024</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2024/11]</span><span class="news-content">🥳 I have passed my Ph.D. qualifying exams and am now a Ph.D. candidate rather than a Ph.D. student.</span></li>
+            <li><span class="news-date">[2024/11]</span><span class="news-content">1 paper is accepted by IEEE ICNC 2024.</span></li>
+          </ul>
+        </section>
+        <section class="news-year-group" data-news-group="2023" aria-labelledby="news-year-2023">
+          <h3 class="news-year-heading" id="news-year-2023" hidden>2023</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2023/12]</span><span class="news-content">🔥 2 papers are accepted by AAAI 2024 and its Workshop.</span></li>
+            <li><span class="news-date">[2023/12]</span><span class="news-content">1 paper is accepted by Applied and Computational Engineering and is selected as the cover paper.</span></li>
+            <li><span class="news-date">[2023/08]</span><span class="news-content">🚀 Book "Neuromorphic Circuits for Nanoscale Devices" has been published (ISBN: 9787111704119).</span></li>
+            <li><span class="news-date">[2023/07]</span><span class="news-content">🔥 1 paper is accepted by IEEE ICTAI 2023.</span></li>
+          </ul>
+        </section>
+        <section class="news-year-group" data-news-group="2022" aria-labelledby="news-year-2022">
+          <h3 class="news-year-heading" id="news-year-2022" hidden>2022</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2022/12]</span><span class="news-content">I have officially graduated with my master's degree!</span></li>
+            <li><span class="news-date">[2022/05]</span><span class="news-content">🚀 1 paper is accepted by IEEE Transactions on Instrumentation and Measurement and is selected as the cover paper.</span></li>
+          </ul>
+        </section>
+        <section class="news-year-group" data-news-group="2021" aria-labelledby="news-year-2021">
+          <h3 class="news-year-heading" id="news-year-2021" hidden>2021</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2021/06]</span><span class="news-content">🚀 2 papers are accepted by IEEE PRAI 2021 and both of them won the Excellent Presentation Award.</span></li>
+          </ul>
+        </section>
+        <section class="news-year-group" data-news-group="2020" aria-labelledby="news-year-2020">
+          <h3 class="news-year-heading" id="news-year-2020" hidden>2020</h3>
+          <ul class="news-list">
+            <li><span class="news-date">[2020/08]</span><span class="news-content">1 paper is accepted by IEEE CDS 2020.</span></li>
+            <li><span class="news-date">[2020/07]</span><span class="news-content">1 paper is accepted by IEEE ICVRV 2020.</span></li>
+            <li><span class="news-date">[2020/07]</span><span class="news-content">1 paper is accepted by ACM ICRAI 2020.</span></li>
+            <li><span class="news-date">[2020/06]</span><span class="news-content">I have officially graduated with my bachelor's degree!</span></li>
+            <li><span class="news-date">[2020/06]</span><span class="news-content">🥳 My undergraduate thesis was selected as an Outstanding Undergraduate Thesis (5/710).</span></li>
+            <li><span class="news-date">[2020/05]</span><span class="news-content">🔥 1 paper is accepted by IEEE 20th ICCT 2020.</span></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- ================== 研究取景器 ================== -->
+    <section class="section-card rm-section rv-section" id="research-map" aria-labelledby="rv-title" data-rv-merged="true">
+      <h2 class="section-title rv-heading" id="rv-title" tabindex="-1">
+        Research Viewfinder
+        <a class="research-all-link" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="All publications on Google Scholar">[ALL]</a>
+        <span class="research-heading-meta">
+          <!-- 引用数手动更新（245，2026 年 12 月） -->
+          <a class="scholar-citations" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="245 Google Scholar citations"><span class="scholar-citation-label" aria-hidden="true"><svg class="scholar-citation-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 40 384 432" width="14" height="16" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="nonzero" d="M 343.75868,106.66243 V 79.430205 L 363.52365,63.999997 H 149.63354 L 20.476345,176.2736 h 85.656075 c -0.15534,2.12494 -0.21914,4.04644 -0.21914,6.22563 0,20.84472 7.2192,38.08662 21.67203,51.86089 14.45284,13.79702 32.25124,20.64784 53.32651,20.64784 4.92319,0 9.75059,-0.36794 14.43842,-1.02419 -2.90722,6.50082 -4.37457,12.52302 -4.37457,18.14228 0,9.87526 4.49924,20.4304 13.46715,31.6418 -39.23377,2.6705 -68.06112,9.73264 -86.43702,21.16322 -10.53108,6.49907 -19.000207,14.70396 -25.390349,24.5311 -6.390569,9.89933 -9.577754,20.51525 -9.577754,31.9616 0,9.64822 2.062375,18.33611 6.21907,26.06233 4.156694,7.7263 9.577757,14.07047 16.312223,18.98408 6.71825,4.96781 14.46899,9.10088 23.219,12.46874 8.73429,3.34378 17.40643,5.71858 26.06106,7.06258 8.62707,1.34222 17.20471,1.9985 25.70579,1.9985 13.46887,0 26.95353,-1.73428 40.54711,-5.18707 13.56165,-3.48461 26.28022,-8.64143 38.17105,-15.4927 11.85935,-6.80488 21.51545,-16.0865 28.9219,-27.7183 7.39024,-11.67998 11.09457,-24.80499 11.09457,-39.33613 0,-11.01584 -2.24964,-21.03852 -6.7502,-30.14073 -4.46864,-9.07202 -9.93785,-16.54102 -16.45271,-22.34403 -6.5008,-5.81263 -12.99987,-11.15539 -19.51512,-15.9679 -6.50083,-4.84488 -12.00021,-9.75058 -16.46884,-14.8129 -4.4848,-5.04657 -6.73444,-10.05419 -6.73444,-14.98395 0,-4.92145 1.73422,-9.67183 5.21588,-14.26559 3.45451,-4.6095 7.67376,-9.04795 12.60967,-13.30571 4.93756,-4.24944 9.87523,-8.96788 14.79665,-14.13302 4.92147,-5.14719 9.14072,-11.82739 12.60971,-20.00822 3.48467,-8.17907 5.20318,-17.44489 5.20318,-27.75679 0,-13.4527 -2.54714,-24.46065 -7.54735,-33.31348 -0.59369,-1.02243 -1.21757,-1.80338 -1.87511,-3.02225 l 56.90745,-46.672136 v 17.118526 c -7.39373,0.92969 -6.62422,5.34582 -6.62422,10.6352 v 128.66719 c 0,5.95832 4.8751,10.83382 10.83386,10.83382 h 3.98869 c 5.95835,0 10.83386,-4.87506 10.83386,-10.83382 V 117.29282 c 0,-5.27669 0.77741,-9.68801 -6.56167,-10.63039 z M 236.39865,329.14114 c 1.14099,0.7503 3.7039,2.78075 7.7184,6.03838 4.0495,3.24319 6.797,5.69582 8.26567,7.41432 1.43851,1.66381 3.5792,4.16501 6.37617,7.54734 2.81268,3.3744 4.7184,6.30394 5.71853,8.73425 1.00016,2.4767 2.01603,5.46089 3.04636,8.94556 0.98567,3.44488 1.48486,6.97595 1.48486,10.56169 0,17.04813 -6.56338,29.68007 -19.65604,37.85915 -13.125,8.18083 -28.76651,12.27368 -46.93767,12.27368 -9.18709,0 -18.2031,-1.09289 -27.06247,-3.1951 -8.84322,-2.11665 -17.31192,-5.3362 -25.39035,-9.60185 -8.07846,-4.25771 -14.57754,-10.20337 -19.50072,-17.79659 -4.93764,-7.64012 -7.40645,-16.41464 -7.40645,-26.24962 0,-10.32022 2.79692,-19.28987 8.42233,-26.90588 5.59343,-7.62564 12.93774,-13.3919 22.03208,-17.3154 9.0624,-3.94582 18.24946,-6.74232 27.56166,-8.39827 9.31221,-1.7023 18.79679,-2.555 28.43842,-2.555 4.46862,0 7.93582,0.25115 10.40465,0.69607 0.45456,0.21918 3.03188,2.07025 7.73456,5.56326 4.70401,3.46237 7.62565,5.59519 8.75047,6.38401 z m -3.35823,-100.5779 c -7.40648,8.85938 -17.73454,13.2882 -30.95363,13.2882 -11.85933,0 -22.29766,-4.76482 -31.26554,-14.31195 -8.99984,-9.52309 -15.42235,-20.32803 -19.34408,-32.43061 -3.93752,-12.10871 -5.90585,-23.98423 -5.90585,-35.648 0,-13.6942 3.59542,-25.35184 10.7809,-34.97598 7.18727,-9.64952 17.49915,-14.48477 30.93786,-14.48477 11.87507,0 22.37423,5.03825 31.43704,15.15677 9.09434,10.08482 15.60961,21.41303 19.5169,33.96799 3.92176,12.5392 5.87345,24.52979 5.87345,35.98399 0,13.44658 -3.70256,24.60984 -11.07663,33.45436 z"/>
+            </svg><span>Cited by</span></span><span class="scholar-citation-count" aria-hidden="true">245</span></a>
+          <span id="rv-equal-note" hidden></span>
+        </span>
+      </h2>
+      <span id="publications" class="rv-publications-anchor" aria-hidden="true"></span>
+      <div class="rv-view-tabs" id="rv-view-tabs" role="tablist" aria-label="Research views">
+        <button type="button" class="rv-view-tab" id="rv-overview-tab" role="tab" aria-selected="true" aria-controls="rv-overview-panel" tabindex="0" data-rv-view="overview"><svg class="rv-tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></svg><span class="rv-tab-label">Overview</span></button>
+        <button type="button" class="rv-view-tab" id="tab-highlight" role="tab" aria-selected="false" aria-controls="highlight" tabindex="-1" data-rv-view="highlight"><svg class="rv-tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></svg><span class="rv-tab-label">Highlight</span></button>
+        <button type="button" class="rv-view-tab" id="tab-ophthalmology" role="tab" aria-selected="false" aria-controls="ophthalmology" tabindex="-1" data-rv-view="ophthalmology"><svg class="rv-tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span class="rv-tab-label">Ophthalmology</span></button>
+        <button type="button" class="rv-view-tab" id="tab-dermatology-papers" role="tab" aria-selected="false" aria-controls="dermatology-papers" tabindex="-1" data-rv-view="dermatology-papers"><svg class="rv-tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.500 10 12 3 12 3Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg><span class="rv-tab-label">Dermatology</span></button>
+        <button type="button" class="rv-view-tab" id="tab-language" role="tab" aria-selected="false" aria-controls="language" tabindex="-1" data-rv-view="language"><svg class="rv-tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 6.5C9.5 4.5 6 4 3 4.5v14c3-.5 6.5 0 9 2 2.5-2 6-2.5 9-2v-14c-3-.5-6.5 0-9 2Z"/><path d="M12 6.5v14M6 8.5c1.2 0 2.1.2 3 .6M15 9.1c.9-.4 1.8-.6 3-.6M6 12c1.2 0 2.1.2 3 .6M15 12.6c.9-.4 1.8-.6 3-.6"/></svg><span class="rv-tab-label">Language</span></button>
+        <button type="button" class="rv-view-tab" id="tab-beyond-papers" role="tab" aria-selected="false" aria-controls="beyond-papers" tabindex="-1" data-rv-view="beyond-papers"><svg class="rv-tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="m12 2.8 9 5v8.4l-9 5-9-5V7.8zM3 7.8l9 5 9-5M12 12.8v8.4M7.5 5.3l9 5"/></svg><span class="rv-tab-label">Beyond</span></button>
+      </div>
+      <section class="rv-panel rv-overview" id="rv-overview-panel" role="tabpanel" aria-labelledby="rv-overview-tab" tabindex="0">
+      <div class="rm-columns">
+        <section class="rm-axis rm-axis-understanding" aria-labelledby="rm-understanding-title">
+          <header class="rm-axis-header">
+            <span class="rm-camera-trim" aria-hidden="true"><span class="rm-camera-viewfinder"></span><span class="rm-camera-grip"></span></span>
+            <div class="rm-viewfinder-status" aria-hidden="true">
+              <span><svg viewBox="0 0 24 24" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><rect x="9" y="9" width="6" height="6"/></svg>AF-S</span>
+              <span class="rm-viewfinder-setting"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m14.31 8 5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16 3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"/></svg><span class="rm-focal-display">24mm · Overview</span></span>
+            </div>
+            <h3 id="rm-understanding-title">
+              <svg class="rm-axis-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <span>Medical Imaging AI</span>
+            </h3>
+            <div class="rm-camera-display">
+            <div class="rm-focus-target rm-live-viewfinder" tabindex="0" role="group"
+              aria-label="Rendered fundus: interactive research camera" aria-describedby="rm-scene-help-understanding">
+              <svg class="rm-live-scene" viewBox="0 0 800 621" aria-hidden="true" focusable="false">
+                <g class="rm-scene-world">
+                  <image href="image/fundus.webp" width="800" height="621" preserveAspectRatio="xMidYMid slice" />
+                  <rect class="rm-scene-detection" x="201" y="196" width="72" height="141" rx="6" opacity="0" />
+                </g>
+              </svg>
+              <div class="rm-scene-grid" aria-hidden="true"></div>
+              <div class="rm-framing-stage" aria-hidden="true">
+                <div class="rm-framing-window"><span class="rm-focus-brackets"></span></div>
+              </div>
+              <div class="rm-scene-topline" aria-hidden="true"><span>FUNDUS STUDY</span><span class="rm-scene-shot">24mm / WIDE</span></div>
+              <div class="rm-scene-caption" aria-hidden="true"><small class="rm-scene-kicker">Overview</small><strong class="rm-scene-caption-title">A new view of my research.</strong></div>
+              <div class="rm-scene-flash" aria-hidden="true"></div>
+            </div>
+          <div class="rm-viewfinder-meter" hidden>
+            <div class="rm-focus-scale">
+              <div class="rm-focus-ticks" role="group" aria-label="Focus a research topic: Medical Imaging AI">
+                <button type="button" data-rm-focus="0" data-rm-focal="24mm" data-rm-active aria-label="24mm · Overview: collapse all topics" title="24mm · Overview: collapse all topics">24<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Questions</span></button>
+                <button type="button" data-rm-focus="1" data-rm-focal="35mm" aria-expanded="false">35<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Biomarkers</span></button>
+                <button type="button" data-rm-focus="2" data-rm-focal="50mm" aria-expanded="false">50<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Vessels</span></button>
+                <button type="button" data-rm-focus="3" data-rm-focal="70mm" aria-expanded="false">70<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Reports</span></button>
+                <button type="button" data-rm-focus="4" data-rm-focal="120mm" aria-expanded="false">120<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Skin</span></button>
+              </div>
+              <input class="rm-focus-range" type="range" min="0" max="4" step="1" value="0"
+                aria-label="Research focus: Medical Imaging AI" aria-controls="rm-understanding-topics"
+                aria-valuetext="24mm · Overview; all topics collapsed">
+            </div>
+            <span class="rm-focus-readout" aria-live="polite" aria-atomic="true">24mm · Overview · click or drag to explore</span>
+          </div>
+            </div>
+            <div class="rm-scene-toolbar" hidden>
+              <button type="button" class="rm-scene-tour" aria-pressed="false">Play tour</button>
+              <button type="button" class="rm-scene-reset">Reset</button>
+              <button type="button" class="rm-scene-capture" title="Collect this research frame">Capture</button>
+            </div>
+            <p class="rm-scene-credit">Rendered illustration, not a patient image</p>
+            <p class="rm-scene-help" id="rm-scene-help-understanding">Choose a lens or frame a detail.<span class="sr-only"> Use arrow keys to aim, plus and minus to zoom, Enter to capture, and Home to reset.</span></p>
+            <span class="sr-only rm-scene-status" role="status" aria-live="polite"></span>
+            <details class="rm-contact-sheet" hidden>
+              <summary class="rm-contact-heading"><span>Collected frames</span><span class="rm-contact-progress" aria-label="Research frames discovered">0 / 4</span></summary>
+              <div class="rm-contact-grid" role="group" aria-label="Collected Medical Imaging AI research">
+                <button type="button" class="rm-contact-card" data-focus="1" aria-pressed="false"><span class="rm-contact-number">35mm · DISC</span><span class="rm-contact-label">Find a frame</span></button>
+                <button type="button" class="rm-contact-card" data-focus="2" aria-pressed="false"><span class="rm-contact-number">50mm · VESSELS</span><span class="rm-contact-label">Find a frame</span></button>
+                <button type="button" class="rm-contact-card" data-focus="3" aria-pressed="false"><span class="rm-contact-number">70mm · MACULA</span><span class="rm-contact-label">Find a frame</span></button>
+                <button type="button" class="rm-contact-card" data-focus="4" aria-pressed="false"><span class="rm-contact-number">120mm · PIGMENT</span><span class="rm-contact-label">Find a frame</span></button>
+              </div>
+            </details>
+
+          </header>
+            <div class="rm-scene-reveal" hidden>
+              <p class="rm-reveal-topic"><strong></strong></p>
+              <div class="rm-reveal-publications"></div>
+            </div>
+          <details class="rm-research-library">
+            <summary>Browse all research</summary>
+            <div class="rm-header-controls">
+              <details class="rm-questions" hidden style="display: none;">
+                <summary><span>Research questions</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+                <p>Which signs in the eye and skin reveal disease early?</p>
+                <p>How can a model explain its findings in a report a clinician can use?</p>
+              </details>
+              <button type="button" class="rm-toggle-all" data-rm-axis="understanding" aria-expanded="false" aria-controls="rm-understanding-topics" hidden>Expand all <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="rm-topics" id="rm-understanding-topics">
+            <details class="rm-topic" id="rm-biomarkers">
+              <summary><span class="rm-index" aria-hidden="true">35<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Glaucoma Biomarkers</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Find the signs of glaucoma in images and clinical data, and explain the diagnosis.</p>
+                <ul class="rm-methods">
+                  <li><em>Knowledge Graphs</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="YFjsv_pBGBYC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YFjsv_pBGBYC" target="_blank" rel="noopener noreferrer" title="GlaKG: A Biomarker-Centric Fundus Knowledge Graph for Explainable Glaucoma Diagnosis and Risk Assessment"><span class="rm-highlight" role="img" aria-label="Highlighted work">🌟</span>&nbsp;[GlaKG]</a><span class="rm-publication-meta">IEEE BIBM 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="pqnbT2bcN3wC" href="https://arxiv.org/abs/2611.11258" target="_blank" rel="noopener noreferrer" title="Auto-GlaKG: Automated Biomarker Reasoning for Explainable Glaucoma Detection">[Auto-GlaKG]</a><span class="rm-publication-meta">arXiv 2026</span></span>
+                  </li>
+                  <li><em>Multimodal Risk and Screening</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="bFI3QPDXJZMC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:bFI3QPDXJZMC" target="_blank" rel="noopener noreferrer" title="Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System"><span class="rm-highlight" role="img" aria-label="Highlighted work">🌟</span>&nbsp;[Fair-Eye Net]</a><span class="rm-publication-meta">IEEE EMBC 2026</span><span class="rm-honor">Best Paper Award</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="u9iWguZQMMsC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u9iWguZQMMsC" target="_blank" rel="noopener noreferrer" title="GlaBoost: A Multimodal Structured Framework for Glaucoma Risk Stratification"><span class="rm-highlight" role="img" aria-label="Highlighted work">🌟</span>&nbsp;[GlaBoost]</a><span class="rm-publication-meta">IEEE EMBC 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="yD5IFk8b50cC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:yD5IFk8b50cC" target="_blank" rel="noopener noreferrer" title="GlaLSTM: A Concurrent LSTM Stream Framework for Glaucoma Detection via Biomarker Relationship Mining">[GlaLSTM]</a><span class="rm-publication-meta">IEEE EMBC 2025</span></span>
+                  </li>
+                  <li><em>Dissertation</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="blknAaTinKkC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:blknAaTinKkC" target="_blank" rel="noopener noreferrer" title="AI-Driven Biomarker Discovery &amp; Progression Modeling for Precision Diagnosis of Glaucoma">[Precision Diagnosis of Glaucoma]</a><span class="rm-publication-meta">Ph.D. dissertation, SMU</span><span class="rm-honor">Outstanding Dissertation</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="rm-topic" id="rm-vessels">
+              <summary><span class="rm-index" aria-hidden="true">50<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Retinal Vessels</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Map retinal vessels without expert labels.</p>
+                <ul class="rm-methods">
+                  <li><em>Unsupervised Segmentation</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="L8Ckcad2t8MC" href="https://arxiv.org/abs/2509.23617" target="_blank" rel="noopener noreferrer" title="BioVessel-Net and RetinaMix: Unsupervised Retinal Vessel Segmentation from OCTA Images"><span class="rm-highlight" role="img" aria-label="Highlighted work">🌟</span>&nbsp;[BioVessel-Net and RetinaMix]</a><span class="rm-publication-meta">Scientific Reports</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="f2IySw72cVMC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:f2IySw72cVMC" target="_blank" rel="noopener noreferrer" title="X-GAN: A Generative AI-Powered Unsupervised Model for Main Vessel Segmentation of Glaucoma Screening">[X-GAN]</a><span class="rm-publication-meta">ICONIP 2025</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="P5F9QuxV20EC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:P5F9QuxV20EC" target="_blank" rel="noopener noreferrer" title="VeinCluster: Unsupervised Segmentation of Retinal Vessels of Glaucoma">[VeinCluster]</a><span class="rm-publication-meta">IEEE EMBC 2025</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="rm-topic" id="rm-reports">
+              <summary><span class="rm-index" aria-hidden="true">70<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Clinical Report Generation</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Turn images and patient data into clinical text.</p>
+                <ul class="rm-methods">
+                  <li><em>Glaucoma Reports</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="xtRiw3GOFMkC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:xtRiw3GOFMkC" target="_blank" rel="noopener noreferrer" title="Automated Glaucoma Report Generation via Dual-Attention Semantic Parallel-LSTM and Multimodal Clinical Data Integration">[Dual-Attention Parallel-LSTM]</a><span class="rm-publication-meta">IEEE BIBE 2025</span></span>
+                  </li>
+                  <li><em>General Medical Reports</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="1sJd4Hv_s6UC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:1sJd4Hv_s6UC" target="_blank" rel="noopener noreferrer" title="CAT-Net: Image-to-Text for Medical Reports Using Adaptive Co-Attention and Triple-LSTM Module">[CAT-Net]</a><span class="rm-publication-meta">IEEE EMBC 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="YsMSGLbcyi4C" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YsMSGLbcyi4C" target="_blank" rel="noopener noreferrer" title="Semantic and Visual Attention-Driven Multi-LSTM Network for Automated Clinical Report Generation">[Multi-LSTM]</a><span class="rm-publication-meta">AI for Health Equity and Fairness</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="4OULZ7Gr8RgC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:4OULZ7Gr8RgC" target="_blank" rel="noopener noreferrer" title="Attention Enhanced Network with Semantic Inspector for Medical Image Report Generation">[Semantic Inspector]</a><span class="rm-publication-meta">IEEE ICTAI 2023</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="rm-topic" id="rm-dermatology">
+              <summary><span class="rm-index" aria-hidden="true">120<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Dermatology</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Recognize skin disease with the concepts dermatologists use.</p>
+                <ul class="rm-methods">
+                  <li><em>Knowledge Graphs</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="SeFeTyx0c_EC" href="https://arxiv.org/abs/2611.27283" target="_blank" rel="noopener noreferrer" title="DermKG: A Concept-Centric Knowledge Graph for Interpretable Skin Disease Diagnosis from Dermatological Morphology">[DermKG]</a><span class="rm-publication-meta">arXiv 2026</span></span>
+                  </li>
+                  <li><em>Lesion Detection and Segmentation</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="dfsIfKJdRG4C" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:dfsIfKJdRG4C" target="_blank" rel="noopener noreferrer" title="Skin Lesion Segmentation Based on Mask R-CNN">[Mask R-CNN]</a><span class="rm-publication-meta">IEEE ICVRV 2020</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="a0OBvERweLwC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:a0OBvERweLwC" target="_blank" rel="noopener noreferrer" title="Skin Lesion Segmentation Based on Deep Learning">[Deep Segmentation]</a><span class="rm-publication-meta">IEEE ICCT 2020</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="CHSYGLWDkRkC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:CHSYGLWDkRkC" target="_blank" rel="noopener noreferrer" title="Using Combined Soft-NMS Algorithm Method with Faster R-CNN Model for Skin Lesion Detection">[Soft-NMS + Faster R-CNN]</a><span class="rm-publication-meta">ACM ICRAI 2020</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            </div>
+          </details>
+        </section>
+        <section class="rm-axis rm-axis-generation" aria-labelledby="rm-generation-title">
+          <header class="rm-axis-header">
+            <span class="rm-camera-trim" aria-hidden="true"><span class="rm-camera-viewfinder"></span><span class="rm-camera-grip"></span></span>
+            <div class="rm-viewfinder-status" aria-hidden="true">
+              <span><svg viewBox="0 0 24 24" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><rect x="9" y="9" width="6" height="6"/></svg>AF-S</span>
+              <span class="rm-viewfinder-setting"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m14.31 8 5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16 3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"/></svg><span class="rm-focal-display">24mm · Overview</span></span>
+            </div>
+            <h3 id="rm-generation-title">
+              <svg class="rm-axis-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 20 7-13 4 7 2.5-4L22 20Z"/><path d="m6.8 11 2.2 1.6 2-1.8"/></svg>
+              <span>Language and Systems</span>
+            </h3>
+            <div class="rm-camera-display">
+            <div class="rm-focus-target rm-live-viewfinder" tabindex="0" role="group"
+              aria-label="Rendered snow mountain and prayer flags: interactive research camera" aria-describedby="rm-scene-help-generation">
+              <svg class="rm-live-scene" viewBox="0 0 800 621" aria-hidden="true" focusable="false">
+                <g class="rm-scene-world">
+                  <image href="image/tibet.webp" width="800" height="621" preserveAspectRatio="xMidYMid slice" />
+                  <rect class="rm-scene-detection" x="201" y="196" width="72" height="141" rx="6" opacity="0" />
+                </g>
+              </svg>
+              <div class="rm-scene-grid" aria-hidden="true"></div>
+              <div class="rm-framing-stage" aria-hidden="true">
+                <div class="rm-framing-window"><span class="rm-focus-brackets"></span></div>
+              </div>
+              <div class="rm-scene-topline" aria-hidden="true"><span>PLATEAU STUDY</span><span class="rm-scene-shot">24mm / WIDE</span></div>
+              <div class="rm-scene-caption" aria-hidden="true"><small class="rm-scene-kicker">Overview</small><strong class="rm-scene-caption-title">A new view of my research.</strong></div>
+              <div class="rm-scene-flash" aria-hidden="true"></div>
+            </div>
+          <div class="rm-viewfinder-meter" hidden>
+            <div class="rm-focus-scale">
+              <div class="rm-focus-ticks" role="group" aria-label="Focus a research topic: Language and Systems">
+                <button type="button" data-rm-focus="0" data-rm-focal="24mm" data-rm-active aria-label="24mm · Overview: collapse all topics" title="24mm · Overview: collapse all topics">24<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Questions</span></button>
+                <button type="button" data-rm-focus="1" data-rm-focal="35mm" aria-expanded="false">35<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Tibetan</span></button>
+                <button type="button" data-rm-focus="2" data-rm-focal="50mm" aria-expanded="false">50<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Evidence</span></button>
+                <button type="button" data-rm-focus="3" data-rm-focal="70mm" aria-expanded="false">70<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Devices</span></button>
+                <button type="button" data-rm-focus="4" data-rm-focal="120mm" aria-expanded="false">120<span class="rm-focus-unit">mm</span><span class="rm-lens-topic">Beyond</span></button>
+              </div>
+              <input class="rm-focus-range" type="range" min="0" max="4" step="1" value="0"
+                aria-label="Research focus: Language and Systems" aria-controls="rm-generation-topics"
+                aria-valuetext="24mm · Overview; all topics collapsed">
+            </div>
+            <span class="rm-focus-readout" aria-live="polite" aria-atomic="true">24mm · Overview · click or drag to explore</span>
+          </div>
+            </div>
+            <div class="rm-scene-toolbar" hidden>
+              <button type="button" class="rm-scene-tour" aria-pressed="false">Play tour</button>
+              <button type="button" class="rm-scene-reset">Reset</button>
+              <button type="button" class="rm-scene-capture" title="Collect this research frame">Capture</button>
+            </div>
+            <p class="rm-scene-credit">Rendered landscape</p>
+            <p class="rm-scene-help" id="rm-scene-help-generation">Choose a lens or frame a detail.<span class="sr-only"> Use arrow keys to aim, plus and minus to zoom, Enter to capture, and Home to reset.</span></p>
+            <span class="sr-only rm-scene-status" role="status" aria-live="polite"></span>
+            <details class="rm-contact-sheet" hidden>
+              <summary class="rm-contact-heading"><span>Collected frames</span><span class="rm-contact-progress" aria-label="Research frames discovered">0 / 4</span></summary>
+              <div class="rm-contact-grid" role="group" aria-label="Collected Language and Systems research">
+                <button type="button" class="rm-contact-card" data-focus="1" aria-pressed="false"><span class="rm-contact-number">35mm · SUMMIT</span><span class="rm-contact-label">Find a frame</span></button>
+                <button type="button" class="rm-contact-card" data-focus="2" aria-pressed="false"><span class="rm-contact-number">50mm · FLAGS</span><span class="rm-contact-label">Find a frame</span></button>
+                <button type="button" class="rm-contact-card" data-focus="3" aria-pressed="false"><span class="rm-contact-number">70mm · MOON</span><span class="rm-contact-label">Find a frame</span></button>
+                <button type="button" class="rm-contact-card" data-focus="4" aria-pressed="false"><span class="rm-contact-number">120mm · LAKE</span><span class="rm-contact-label">Find a frame</span></button>
+              </div>
+            </details>
+
+          </header>
+            <div class="rm-scene-reveal" hidden>
+              <p class="rm-reveal-topic"><strong></strong></p>
+              <div class="rm-reveal-publications"></div>
+            </div>
+          <details class="rm-research-library">
+            <summary>Browse all research</summary>
+            <div class="rm-header-controls">
+              <details class="rm-questions" hidden style="display: none;">
+                <summary><span>Research questions</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+                <p>How can language models serve low-resource languages such as Tibetan?</p>
+                <p>Where else do these methods hold up, from memristors to SEC filings?</p>
+              </details>
+              <button type="button" class="rm-toggle-all" data-rm-axis="generation" aria-expanded="false" aria-controls="rm-generation-topics" hidden>Expand all <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="rm-topics" id="rm-generation-topics">
+            <details class="rm-topic" id="rm-tibetan">
+              <summary><span class="rm-index" aria-hidden="true">35<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Tibetan Language AI</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Build the data, benchmarks and tools that Tibetan language AI needs.</p>
+                <ul class="rm-methods">
+                  <li><em>Data and Benchmarks</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="u_35RYKgDlwC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u_35RYKgDlwC" target="_blank" rel="noopener noreferrer" title="TLUE: A Tibetan Language Understanding Evaluation Benchmark"><span class="rm-highlight" role="img" aria-label="Highlighted work">🌟</span>&nbsp;[TLUE]</a><span class="rm-publication-meta">EMNLP 2025</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="BqipwSGYUEgC" href="https://arxiv.org/abs/2503.18288" target="_blank" rel="noopener noreferrer" title="TFD: A Comprehensive Structured Tibetan Foundation Dataset for Low-Resource Language Processing and Large-Scale Modeling">[TFD]</a><span class="rm-publication-meta">arXiv 2025</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="hC7cP41nSMkC" href="https://arxiv.org/abs/2510.19144" target="_blank" rel="noopener noreferrer" title="Tibetan Language and AI: A Comprehensive Survey of Resources, Methods and Challenges"><span class="rm-highlight" role="img" aria-label="Highlighted work">🌟</span>&nbsp;[Survey]</a><span class="rm-publication-meta">arXiv 2025</span></span>
+                  </li>
+                  <li><em>Speech and Spelling</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="EUQCXRtRnyEC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:EUQCXRtRnyEC" target="_blank" rel="noopener noreferrer" title="TMD-TTS: A Unified Tibetan Multi-Dialect Text-to-Speech Framework for Ü-Tsang, Amdo and Kham Speech Dataset Generation">[TMD-TTS]</a><span class="rm-publication-meta">IEEE ICASSP 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="MXK_kJrjxJIC" href="https://arxiv.org/abs/2505.08037" target="_blank" rel="noopener noreferrer" title="TiSpell: A Semi-Masked Methodology for Tibetan Spelling Correction Covering Multi-Level Error with Data Augmentation">[TiSpell]</a><span class="rm-publication-meta">arXiv 2025</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="rm-topic" id="rm-reliable">
+              <summary><span class="rm-index" aria-hidden="true">50<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Reliable Language Models</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Check evidence and correct errors before a model answers.</p>
+                <ul class="rm-methods">
+                  <li><em>Evidence Verification</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="UxriW0iASnsC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:UxriW0iASnsC" target="_blank" rel="noopener noreferrer" title="SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation">[SURE-RAG]</a><span class="rm-publication-meta">IEEE PRAI 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="nb7KW1ujOQ8C" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:nb7KW1ujOQ8C" target="_blank" rel="noopener noreferrer" title="Evidence Absence Is Not Evidence Insufficiency: Diagnosing NEI Construction Artifacts in Fact Verification">[Evidence Absence]</a><span class="rm-publication-meta">Findings of EMNLP 2026</span></span>
+                  </li>
+                  <li><em>Speech Recognition Correction</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="QIV2ME_5wuYC" href="https://arxiv.org/abs/2509.15095" target="_blank" rel="noopener noreferrer" title="Listening, Imagining &amp; Refining: A Heuristic Optimized ASR Correction Framework with LLMs">[LIR]</a><span class="rm-publication-meta">arXiv 2025</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="rm-topic" id="rm-memristor">
+              <summary><span class="rm-index" aria-hidden="true">70<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Memristive and Edge Computing</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Run neural networks on memristors and small devices.</p>
+                <ul class="rm-methods">
+                  <li><em>Memristive Computing</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="zA6iFVUQeVQC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:zA6iFVUQeVQC" target="_blank" rel="noopener noreferrer" title="Memristive Computing for Tibetan Spellchecker">[Tibetan Spellchecker]</a><span class="rm-publication-meta">Journal of Systems Engineering and Electronics</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="KxtntwgDAa4C" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:KxtntwgDAa4C" target="_blank" rel="noopener noreferrer" title="Nonideality-Aware Training Pipeline via Noise Modeling and IV Nonlinearity Embedding for Robust Memristive Neural Networks">[Nonideality-Aware Training]</a><span class="rm-publication-meta">Int. Conf. on Computer Vision, Robotics, and Automation</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="fPk4N6BV_jEC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:fPk4N6BV_jEC" target="_blank" rel="noopener noreferrer" title="Memristive Binary Firefly Algorithm with Orthogonal Crossing">[Binary Firefly]</a><span class="rm-publication-meta">BNNIO 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="_xSYboBqXhAC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:_xSYboBqXhAC" target="_blank" rel="noopener noreferrer" title="Tibetan Syllable Component Recognization with Memristor">[Syllable Recognition]</a><span class="rm-publication-meta">ICNC 2024</span></span>
+                  </li>
+                  <li><em>Edge Vision</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="4JMBOYKVnBMC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:4JMBOYKVnBMC" target="_blank" rel="noopener noreferrer" title="Application of YOLOv5 for Mask Detection on IoT">[YOLOv5 on IoT]</a><span class="rm-publication-meta">Applied and Computational Engineering</span><span class="rm-honor">Cover Paper</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="rm-topic" id="rm-beyond">
+              <summary><span class="rm-index" aria-hidden="true">120<span class="rm-focus-unit">mm</span></span><span class="rm-topic-title">Vision, Finance and More</span><span class="rm-chevron" aria-hidden="true"></span></summary>
+              <div class="rm-topic-body">
+                <p class="rm-focus">Apply learning methods to finance, sensing and other data.</p>
+                <ul class="rm-methods">
+                  <li><em>Finance and Graphs</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="j3f4tGmQtD8C" href="https://arxiv.org/abs/2507.20162" target="_blank" rel="noopener noreferrer" title="IFD: A Large-Scale Benchmark for Insider Filing Violation Detection">[IFD]</a><span class="rm-publication-meta">arXiv 2025</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="dshw04ExmUIC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:dshw04ExmUIC" target="_blank" rel="noopener noreferrer" title="MaBoost: Hybrid Sequence Representation with Gradient Boosted Trees">[MaBoost]</a><span class="rm-publication-meta">IEEE PRAI 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="LkGwnXOMwfcC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:LkGwnXOMwfcC" target="_blank" rel="noopener noreferrer" title="Temporal Graph Neural Network-Powered Paper Recommendation on Dynamic Citation Networks">[Temporal GNN]</a><span class="rm-publication-meta">AAAI 2024</span></span>
+                  </li>
+                  <li><em>Vision and Sensing</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="maZDTaKrznsC" href="https://arxiv.org/abs/2604.09142" target="_blank" rel="noopener noreferrer" title="Geometry Reinforced Efficient Attention Tuning Equipped with Normals for Robust Stereo Matching">[Stereo Matching]</a><span class="rm-publication-meta">arXiv 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="zYLM7Y9cAGgC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener noreferrer" title="Small-Scale Robust Digital Recognition of Meters Under Unstable and Complex Conditions">[Meter Reading]</a><span class="rm-publication-meta">IEEE Transactions on Instrumentation and Measurement</span><span class="rm-honor">Cover Paper</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="NhqRSupF_l8C" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:NhqRSupF_l8C" target="_blank" rel="noopener noreferrer" title="Using the Improved Mask R-CNN and Softer-NMS for Target Segmentation of Remote Sensing Image">[Remote Sensing]</a><span class="rm-publication-meta">IEEE PRAI 2021</span><span class="rm-honor">Excellent Presentation</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="b0M2c_1WBrUC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:b0M2c_1WBrUC" target="_blank" rel="noopener noreferrer" title="UAV Automatic Docking Technology Based on Deep Learning">[UAV Docking]</a><span class="rm-publication-meta">IEEE CDS 2020</span></span>
+                  </li>
+                  <li><em>Health and Quantum</em>:
+                    <span class="rm-publication"><a class="rm-paper" data-paper="hMod-77fHWUC" href="https://arxiv.org/abs/2605.08302" target="_blank" rel="noopener noreferrer" title="SGC-RML: A Reliable and Interpretable Longitudinal Assessment for PD in Real-World DNS">[SGC-RML]</a><span class="rm-publication-meta">arXiv 2026</span></span>
+                    <span class="rm-publication"><a class="rm-paper" data-paper="abG-DnoFyZgC" href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:abG-DnoFyZgC" target="_blank" rel="noopener noreferrer" title="Optimization of Quantum Key Distribution Parameters Based on Random Forest">[QKD]</a><span class="rm-publication-meta">IEEE PRAI 2021</span><span class="rm-honor">Excellent Presentation</span></span>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            </div>
+          </details>
+        </section>
+      </div>
+      </section>
+
+      <section class="research-panel highlight rv-panel" id="highlight" role="tabpanel" aria-labelledby="tab-highlight" tabindex="0" hidden>
+        <p class="research-scope">Selected papers.</p>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:bFI3QPDXJZMC">Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2026 · Best Paper Award</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:bFI3QPDXJZMC">Scholar</a>
+          </div>
+          <p class="research-authors">W Wei, S Yao, <strong>C Huang</strong>, X Gao, HW Huang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YFjsv_pBGBYC">GlaKG: A Biomarker-Centric Fundus Knowledge Graph for Explainable Glaucoma Diagnosis and Risk Assessment</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE BIBM 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YFjsv_pBGBYC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, J Zhang, Y Jiang, Y Liu, K Kooner, Y Liu, T Lee, Y Xie, W Shi, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2509.23617">BioVessel-Net and RetinaMix: Unsupervised Retinal Vessel Segmentation from OCTA Images</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Scientific Reports (accepted), 2026</span>
+            <a href="https://arxiv.org/abs/2509.23617">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:L8Ckcad2t8MC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, W Xie, F Gao, Y Liu, R Wu, Z Han, J Qiu, X Wang, Z Yang, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u9iWguZQMMsC">GlaBoost: A Multimodal Structured Framework for Glaucoma Risk Stratification</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u9iWguZQMMsC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Z Han, W Xie, K Kooner, T Lee, JK Wang, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u_35RYKgDlwC">TLUE: A Tibetan Language Understanding Evaluation Benchmark</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">EMNLP 2025</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u_35RYKgDlwC">Scholar</a>
+          </div>
+          <p class="research-authors">F Gao, <strong>C Huang</strong>, Y Liu, N Tashi, X Wang, T Tsering, B Ma-bao, R Duojie, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2510.19144">Tibetan Language and AI: A Comprehensive Survey of Resources, Methods and Challenges</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2025</span>
+            <a href="https://arxiv.org/abs/2510.19144">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:hC7cP41nSMkC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, N Tashi, F Gao, Y Liu, J Li, H Tian, S Jiang, T Tsering, B Ma-bao, et al.</p>
+        </article>
+      </section>
+
+      <section class="research-panel perception rv-panel" id="ophthalmology" role="tabpanel" aria-labelledby="tab-ophthalmology" tabindex="0" hidden>
+        <p class="research-scope">Glaucoma biomarkers, retinal vessels and clinical reports. 13 papers.</p>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YFjsv_pBGBYC">GlaKG: A Biomarker-Centric Fundus Knowledge Graph for Explainable Glaucoma Diagnosis and Risk Assessment</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE BIBM 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YFjsv_pBGBYC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, J Zhang, Y Jiang, Y Liu, K Kooner, Y Liu, T Lee, Y Xie, W Shi, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:bFI3QPDXJZMC">Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2026 · Best Paper Award</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:bFI3QPDXJZMC">Scholar</a>
+          </div>
+          <p class="research-authors">W Wei, S Yao, <strong>C Huang</strong>, X Gao, HW Huang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u9iWguZQMMsC">GlaBoost: A Multimodal Structured Framework for Glaucoma Risk Stratification</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u9iWguZQMMsC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Z Han, W Xie, K Kooner, T Lee, JK Wang, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2611.11258">Auto-GlaKG: Automated Biomarker Reasoning for Explainable Glaucoma Detection</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2026</span>
+            <a href="https://arxiv.org/abs/2611.11258">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:pqnbT2bcN3wC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Z Han, Y Hu, Y Ding, J Qiu, Y Liu</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:blknAaTinKkC">AI-Driven Biomarker Discovery &amp; Progression Modeling for Precision Diagnosis of Glaucoma</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Ph.D. dissertation, SMU, 2026 · Outstanding Dissertation</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:blknAaTinKkC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong></p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2509.23617">BioVessel-Net and RetinaMix: Unsupervised Retinal Vessel Segmentation from OCTA Images</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Scientific Reports (accepted), 2026</span>
+            <a href="https://arxiv.org/abs/2509.23617">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:L8Ckcad2t8MC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, W Xie, F Gao, Y Liu, R Wu, Z Han, J Qiu, X Wang, Z Yang, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:1sJd4Hv_s6UC">CAT-Net: Image-to-Text for Medical Reports Using Adaptive Co-Attention and Triple-LSTM Module</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:1sJd4Hv_s6UC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Z Han, Y Liu, F Gao, Y Liu, J Qiu, J Li, W Wei, H Tian, Y Zhang, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:yD5IFk8b50cC">GlaLSTM: A Concurrent LSTM Stream Framework for Glaucoma Detection via Biomarker Relationship Mining</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2025</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:yD5IFk8b50cC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, W Xie, T Lee, K Kooner, N Zhang, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:f2IySw72cVMC">X-GAN: A Generative AI-Powered Unsupervised Model for Main Vessel Segmentation of Glaucoma Screening</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">ICONIP 2025</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:f2IySw72cVMC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, W Xie, T Lee, K Kooner, JK Wang, N Zhang, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:P5F9QuxV20EC">VeinCluster: Unsupervised Segmentation of Retinal Vessels of Glaucoma</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE EMBC 2025</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:P5F9QuxV20EC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, W Xie, T Lee, K Kooner, N Zhang, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:xtRiw3GOFMkC">Automated Glaucoma Report Generation via Dual-Attention Semantic Parallel-LSTM and Multimodal Clinical Data Integration</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE BIBE 2025</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:xtRiw3GOFMkC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, W Xie, Z Han, T Lee, K Kooner, JK Wang, N Zhang, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YsMSGLbcyi4C">Semantic and Visual Attention-Driven Multi-LSTM Network for Automated Clinical Report Generation</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">AI for Health Equity and Fairness, 2024</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:YsMSGLbcyi4C">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, J Shen, B Hu, M Ausaf Ali Haqqani, T Lee, K Kooner, N Zhang, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:4OULZ7Gr8RgC">Attention Enhanced Network with Semantic Inspector for Medical Image Report Generation</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE ICTAI 2023</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:4OULZ7Gr8RgC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Lin, Q Tang, H Wang, <strong>C Huang</strong>, E Favour, X Wang, X Feng, Y Yu</p>
+        </article>
+      </section>
+
+      <section class="research-panel evaluation rv-panel" id="dermatology-papers" role="tabpanel" aria-labelledby="tab-dermatology-papers" tabindex="0" hidden>
+        <p class="research-scope">Skin disease recognition, from lesion segmentation to knowledge graphs. 4 papers.</p>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2611.27283">DermKG: A Concept-Centric Knowledge Graph for Interpretable Skin Disease Diagnosis from Dermatological Morphology</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2026</span>
+            <a href="https://arxiv.org/abs/2611.27283">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:SeFeTyx0c_EC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Y Li, M Lin</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:dfsIfKJdRG4C">Skin Lesion Segmentation Based on Mask R-CNN</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE ICVRV 2020</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:dfsIfKJdRG4C">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, A Yu, Y Wang, H He</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:a0OBvERweLwC">Skin Lesion Segmentation Based on Deep Learning</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE ICCT 2020</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:a0OBvERweLwC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Y Yu, M Qi</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:CHSYGLWDkRkC">Using Combined Soft-NMS Algorithm Method with Faster R-CNN Model for Skin Lesion Detection</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">ACM ICRAI 2020</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:CHSYGLWDkRkC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, A Yu, H He</p>
+        </article>
+      </section>
+
+      <section class="research-panel simulation rv-panel" id="language" role="tabpanel" aria-labelledby="tab-language" tabindex="0" hidden>
+        <p class="research-scope">Tibetan language AI, speech and evidence verification. 8 papers.</p>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:nb7KW1ujOQ8C">Evidence Absence Is Not Evidence Insufficiency: Diagnosing NEI Construction Artifacts in Fact Verification</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Findings of EMNLP 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:nb7KW1ujOQ8C">Scholar</a>
+          </div>
+          <p class="research-authors">J Qiu, Z Han, <strong>C Huang</strong></p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:EUQCXRtRnyEC">TMD-TTS: A Unified Tibetan Multi-Dialect Text-to-Speech Framework for Ü-Tsang, Amdo and Kham Speech Dataset Generation</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE ICASSP 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:EUQCXRtRnyEC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Liu, Z Zhang, B Ma-Bao, R Duojie, Y Cai, Y Yu, X Wang, F Gao, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:UxriW0iASnsC">SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE PRAI 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:UxriW0iASnsC">Scholar</a>
+          </div>
+          <p class="research-authors">J Qiu, Z Han, <strong>C Huang</strong></p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u_35RYKgDlwC">TLUE: A Tibetan Language Understanding Evaluation Benchmark</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">EMNLP 2025</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:u_35RYKgDlwC">Scholar</a>
+          </div>
+          <p class="research-authors">F Gao, <strong>C Huang</strong>, Y Liu, N Tashi, X Wang, T Tsering, B Ma-bao, R Duojie, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2510.19144">Tibetan Language and AI: A Comprehensive Survey of Resources, Methods and Challenges</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2025</span>
+            <a href="https://arxiv.org/abs/2510.19144">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:hC7cP41nSMkC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, N Tashi, F Gao, Y Liu, J Li, H Tian, S Jiang, T Tsering, B Ma-bao, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2503.18288">TFD: A Comprehensive Structured Tibetan Foundation Dataset for Low-Resource Language Processing and Large-Scale Modeling</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2025</span>
+            <a href="https://arxiv.org/abs/2503.18288">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:BqipwSGYUEgC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, F Gao, N Tashi, Y Liu, Y Liu, W Wei, X Wang, Y Yu</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2505.08037">TiSpell: A Semi-Masked Methodology for Tibetan Spelling Correction Covering Multi-Level Error with Data Augmentation</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2025</span>
+            <a href="https://arxiv.org/abs/2505.08037">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:MXK_kJrjxJIC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Liu, F Xiao, Z Zhang, Y Yu, <strong>C Huang</strong>, F Gao, X Wang, M Ban, M Fan, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2509.15095">Listening, Imagining &amp; Refining: A Heuristic Optimized ASR Correction Framework with LLMs</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2025</span>
+            <a href="https://arxiv.org/abs/2509.15095">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:QIV2ME_5wuYC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Liu, Z Zhang, <strong>C Huang</strong>, Y Yu, X Wang, Y Cai, N Tashi</p>
+        </article>
+      </section>
+
+      <section class="research-panel surveys rv-panel" id="beyond-papers" role="tabpanel" aria-labelledby="tab-beyond-papers" tabindex="0" hidden>
+        <p class="research-scope">Memristive computing, computer vision, finance and sensing. 14 papers.</p>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:dshw04ExmUIC">MaBoost: Hybrid Sequence Representation with Gradient Boosted Trees</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE PRAI 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:dshw04ExmUIC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Liu, X Ma, J Li, Z Han, J Qiu, YA Moe, Y Ma, Y Shen, <strong>C Huang</strong></p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2605.08302">SGC-RML: A Reliable and Interpretable Longitudinal Assessment for PD in Real-World DNS</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2026</span>
+            <a href="https://arxiv.org/abs/2605.08302">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:hMod-77fHWUC">Scholar</a>
+          </div>
+          <p class="research-authors">W Wei, R Gao, S Yao, X Zhao, <strong>C Huang</strong>, HW Huang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2604.09142">Geometry Reinforced Efficient Attention Tuning Equipped with Normals for Robust Stereo Matching</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2026</span>
+            <a href="https://arxiv.org/abs/2604.09142">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:maZDTaKrznsC">Scholar</a>
+          </div>
+          <p class="research-authors">J Li, X Chen, Z Jiang, <strong>C Huang</strong>, YH Li, J Wang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:zA6iFVUQeVQC">Memristive Computing for Tibetan Spellchecker</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Journal of Systems Engineering and Electronics, 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:zA6iFVUQeVQC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Yongbin, L Yutong, S Jiarun, B Ma-bao, W Xiangxiang, T Drolma, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:KxtntwgDAa4C">Nonideality-Aware Training Pipeline via Noise Modeling and IV Nonlinearity Embedding for Robust Memristive Neural Networks</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Int. Conf. on Computer Vision, Robotics, and Automation, 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:KxtntwgDAa4C">Scholar</a>
+          </div>
+          <p class="research-authors">X Chen, Y Liu, Y Yu, X Wang, <strong>C Huang</strong>, L Gu, Z Zhang, N Tashi</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:fPk4N6BV_jEC">Memristive Binary Firefly Algorithm with Orthogonal Crossing</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">BNNIO 2026</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:fPk4N6BV_jEC">Scholar</a>
+          </div>
+          <p class="research-authors">L Gu, J Chen, <strong>C Huang</strong>, Z Zhang, X Wang, Y Yu</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://arxiv.org/abs/2507.20162">IFD: A Large-Scale Benchmark for Insider Filing Violation Detection</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">arXiv preprint, 2025</span>
+            <a href="https://arxiv.org/abs/2507.20162">Paper</a>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:j3f4tGmQtD8C">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, F Gao, Y Liu, Y Liu, X Ma, Y Aung Moe, Y Zhang, Y Ma, H Wang, et al.</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:LkGwnXOMwfcC">Temporal Graph Neural Network-Powered Paper Recommendation on Dynamic Citation Networks</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">AAAI 2024</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:LkGwnXOMwfcC">Scholar</a>
+          </div>
+          <p class="research-authors">J Shen, MAA Haqqani, B Hu, <strong>C Huang</strong>, X Xie, T Lee, J Zhang</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:_xSYboBqXhAC">Tibetan Syllable Component Recognization with Memristor</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">ICNC 2024</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:_xSYboBqXhAC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Liu, J Shen, Y Yu, B Ma-Bao, T Tsering, X Wang, <strong>C Huang</strong>, N Tashi</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:4JMBOYKVnBMC">Application of YOLOv5 for Mask Detection on IoT</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">Applied and Computational Engineering, 2023 · Cover Paper</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:4JMBOYKVnBMC">Scholar</a>
+          </div>
+          <p class="research-authors"><strong>C Huang</strong>, Y Liu, J Li, H Tian, H Chen</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:zYLM7Y9cAGgC">Small-Scale Robust Digital Recognition of Meters Under Unstable and Complex Conditions</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE Transactions on Instrumentation and Measurement, 2022 · Cover Paper</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:zYLM7Y9cAGgC">Scholar</a>
+          </div>
+          <p class="research-authors">Q Lv, Y Rao, S Zeng, <strong>C Huang</strong>, Z Cheng</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:NhqRSupF_l8C">Using the Improved Mask R-CNN and Softer-NMS for Target Segmentation of Remote Sensing Image</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE PRAI 2021 · Excellent Presentation</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:NhqRSupF_l8C">Scholar</a>
+          </div>
+          <p class="research-authors">Y Wang, Y Rao, <strong>C Huang</strong>, Y Yang, Y Huang, Q He</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:abG-DnoFyZgC">Optimization of Quantum Key Distribution Parameters Based on Random Forest</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE PRAI 2021 · Excellent Presentation</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:abG-DnoFyZgC">Scholar</a>
+          </div>
+          <p class="research-authors">Y Yi, Y Rao, <strong>C Huang</strong>, S Zeng, Y Yang, Q He, X Chen</p>
+        </article>
+        <article class="research-work">
+          <div class="research-work-heading">
+            <h3><a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:b0M2c_1WBrUC">UAV Automatic Docking Technology Based on Deep Learning</a></h3>
+          </div>
+          <div class="paper-links">
+            <span class="research-venue">IEEE CDS 2020</span>
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=Nu6MoooAAAAJ&amp;view_op=view_citation&amp;citation_for_view=Nu6MoooAAAAJ:b0M2c_1WBrUC">Scholar</a>
+          </div>
+          <p class="research-authors">T Zhou, <strong>C Huang</strong></p>
+        </article>
+      </section>
+
+    </section>
+
+    <!-- ================== 长期愿景 ================== -->
+    <section class="section-card" aria-labelledby="vision">
+      <h2 class="section-title" id="vision">Long-Term Vision</h2>
+      <p class="vision-intro">I aim to advance <strong>Ophthalmology AI</strong> by building clinically grounded, trustworthy and multimodal intelligence systems. I frame this mission through the <strong>Hippocrates</strong> paradigm:</p>
+      <div class="vision-cards">
+        <div class="v-card"><span class="v-title">Biomarker Intelligence</span><div class="v-desc">Discovering specific biomarkers from multimodal medical data, like fundus, OCT, OCTA and clinical metadata, through robust and interpretable AI.</div></div>
+        <div class="v-card"><span class="v-title">Clinically Aligned Generation</span><div class="v-desc">Developing report-generation and decision-support models that integrate imaging, physiology and language to produce clinically reliable outputs.</div></div>
+        <div class="v-card"><span class="v-title">Diagnostic System</span><div class="v-desc">Building agentic medical AI systems with reasoning, memory and self-improving capabilities to support longitudinal disease progression modeling and intervention.</div></div>
+      </div>
+    </section>
+
+    <!-- ================== 工作与教育 ================== -->
+    <section class="section-card" id="research-experience-card" aria-labelledby="experience">
+      <h2 class="section-title" id="experience">Work Experience</h2>
+      <div class="experience-grid">
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/wus.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Washington University in St. Louis, USA</strong>
+            <p>Senior Postdoctoral Fellow, Department of Genetics, School of Medicine</p>
+            <p><span class="experience-date">Sep 2026 - Now</span></p>
+            <p class="muted">Advisor: <a href="https://wshi83.github.io/">Prof. Wenqi Shi</a></p>
+            <p class="muted">Digital Health &amp; AI</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/utswpb.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>UT Southwestern Medical Center, USA</strong>
+            <p>Postdoctoral Fellow, Department of Health Data Science &amp; Biostatistics, Peter O'Donnell Jr. School of Public Health</p>
+            <p><span class="experience-date">Jun 2026 - Aug 2026</span></p>
+            <p class="muted">Advisors: <a href="https://qbrc.swmed.edu/labs/xiaolab/">Prof. Guanghua Xiao</a> and <a href="https://qbrc.swmed.edu/labs/xielab/">Prof. Yang Xie</a></p>
+            <p class="muted">Medical AI</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/ZenWeave.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>ZenWeave AI, USA</strong>
+            <p>Senior Research Scientist, Chief Technology Executive Team</p>
+            <p><span class="experience-date">Jan 2026 - Jun 2026</span></p>
+            <p class="muted">Collaboration: <a href="https://website.jingxiqiu.com/">Jingxi Qiu</a></p>
+            <p class="muted">Quantitative Finance</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/utswo.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>UT Southwestern Medical Center, USA</strong>
+            <p>Research Associate, Department of Ophthalmology</p>
+            <p><span class="experience-date">Sep 2024 - Dec 2025</span></p>
+            <p class="muted">Advisors: <a href="https://utswmed.org/doctors/karanjit-kooner/">Dr. Karanjit Kooner</a> and <a href="https://profiles.utsouthwestern.edu/profile/233969/jui-kai-wang.html">Prof. Jui-Kai Wang</a></p>
+            <p class="muted">OCTA Imaging</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/utswo.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>UT Southwestern Medical Center, USA</strong>
+            <p>Research Scientist, Department of Ophthalmology</p>
+            <p><span class="experience-date">Jun 2024 - Aug 2024</span></p>
+            <p class="muted">Advisor: <a href="https://utswmed.org/doctors/karanjit-kooner/">Dr. Karanjit Kooner</a></p>
+            <p class="muted">Medical Imaging in Glaucoma</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/smulyle.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Southern Methodist University, USA</strong>
+            <p id="nasa-trigger">Research Assistant, Department of Computer Science, Lyle School of Engineering</p>
+            <p><span class="experience-date">Jan 2024 - Dec 2025</span></p>
+            <p class="muted">Advisor: <a href="https://s2.smu.edu/~jiazhang/">Prof. Jia Zhang</a></p>
+            <p class="muted">AI for Diagnosis &amp; Treatment of Glaucoma</p>
+          </div>
+        </article>
+        <article class="experience-item secret" id="nasa-secret">
+          <div class="logo-box"><img src="Work/NASA.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>National Aeronautics and Space Administration, USA</strong>
+            <p>Research Fellow, Earth Science Division, Headquarters</p>
+            <p><span class="experience-date">Jan 2024 - Dec 2025</span></p>
+            <p class="muted">Advisor: <a href="https://science.nasa.gov/people/high-end-computing-program-manager/">Dr. Tsengdar Lee</a></p>
+            <p class="muted">Confidential Research: AI for Atmospheric Science &amp; Remote Sensing</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/smulyle.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Southern Methodist University, USA</strong>
+            <p>Teaching Assistant, Department of Computer Science, Lyle School of Engineering</p>
+            <p><span class="experience-date">Aug 2023 - Dec 2023</span></p>
+            <p class="muted">Supervisor: <a href="https://michael.hahsler.net/">Prof. Michael Hahsler</a></p>
+            <p class="muted">CS 2341, Data Structure</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/thu.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Tsinghua University, China</strong>
+            <p>Research Associate, Department of Electronic Engineering</p>
+            <p><span class="experience-date">Mar 2021 - Jul 2021</span></p>
+            <p class="muted">Advisors: <a href="https://web.ee.tsinghua.edu.cn/yanghuazhong/zh_CN/index.htm">Prof. Huazhong Yang</a> and <a href="https://teacher.nwpu.edu.cn/2023010044">Prof. Lu Zhang</a></p>
+            <p class="muted">AI Chips Design, Electronic Design Automation</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Work/dianjiansc.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Sichuan Electric Power Design &amp; Consulting Co., Ltd., China</strong>
+            <p>Telecommunication &amp; SCADA Design Engineer, Department of Telecommunication Engineering</p>
+            <p><span class="experience-date">Jan 2019 - Jul 2019</span></p>
+            <p class="muted">5G Station Development</p>
+          </div>
+        </article>
+      </div>
+      <h2 class="section-title" id="education">Education</h2>
+      <div class="experience-grid">
+        <article class="experience-item">
+          <div class="logo-box"><img src="Education/smu.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Southern Methodist University, USA</strong>
+            <p>Ph.D. in Computer Science</p>
+            <p><span class="experience-date">Sep 2023 - Dec 2025</span></p>
+            <p class="muted">Advisor: <a href="https://s2.smu.edu/~jiazhang/">Prof. Jia Zhang</a></p>
+            <p class="muted">Ophthalmology AI</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Education/cuhk.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>The Chinese University of Hong Kong, Hong Kong</strong>
+            <p>M.Sc. in Information Engineering</p>
+            <p><span class="experience-date">Sep 2021 - Dec 2022</span></p>
+            <p class="muted">Advisor: <a href="https://www.linkedin.com/in/johnkzao/?originalSubdomain=tw">Prof. John Kar-Kin Zao</a></p>
+            <p class="muted">AIoT for Public Health</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Education/uestc.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>University of Electronic Science and Technology of China, China</strong>
+            <p>B.Eng. in Information Engineering</p>
+            <p><span class="experience-date">Sep 2016 - Jun 2020</span></p>
+            <p class="muted">Advisor: <a href="https://sise.uestc.edu.cn/info/1035/13638.htm">Prof. Yongbin Yu</a></p>
+            <p class="muted">Medical Imaging in Skin Lesion</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Education/itu.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>International Technological University, USA</strong>
+            <p>Summer Exchange</p>
+            <p><span class="experience-date">Jul 2018 - Aug 2018</span></p>
+            <p class="muted">Advisor: <a href="https://itu.edu/home/academics/electrical-computer-engineering-department/electrical-computer-engineering-faculty/">Prof. JeongHee Kim</a></p>
+            <p class="muted">Development of a Raspberry Pi-Based Remote-Controlled Car</p>
+          </div>
+        </article>
+        <article class="experience-item">
+          <div class="logo-box"><img src="Education/rutgers.jpg" alt="" loading="lazy" decoding="async"></div>
+          <div class="experience-details">
+            <strong>Rutgers University, USA</strong>
+            <p>Summer Exchange</p>
+            <p><span class="experience-date">Jul 2017 - Aug 2017</span></p>
+            <p class="muted">Advisors: <a href="https://mae.rutgers.edu/hae-chang-gea">Prof. Hae Chang Gea</a> and <a href="https://www.linkedin.com/in/tian-jin-engineering/">Dr. Tian Jin</a></p>
+            <p class="muted">Design and Implementation of 3D Printing Using SolidWorks</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================== 演讲 ================== -->
+    <section class="section-card" aria-labelledby="talks">
+      <h2 class="section-title" id="talks">Talks</h2>
+      <ul class="talks-list" role="list">
+        <li class="talk-entry">
+          <time class="talk-date" datetime="2026-01-17">2026.01</time>
+          <div class="talk-details">
+            <h3 class="talk-title">From Digital Clones to Next-Generation AI Systems</h3>
+            <p class="talk-meta"><span>SoftStone Group Headquarters &bull; Beijing, China</span></p>
+          </div>
+        </li>
+        <li class="talk-entry">
+          <time class="talk-date" datetime="2026-01-16">2026.01</time>
+          <div class="talk-details">
+            <h3 class="talk-title">Large Language Model &amp; Medical AI Agent</h3>
+            <p class="talk-meta"><span>Ant T Space &bull; Beijing, China</span></p>
+          </div>
+        </li>
+        <li class="talk-entry">
+          <time class="talk-date" datetime="2026-01-14">2026.01</time>
+          <div class="talk-details">
+            <h3 class="talk-title">Digital Agents &amp; Financial AI</h3>
+            <p class="talk-meta"><span>E-Fund Management Co., Ltd. &bull; Beijing, China</span></p>
+          </div>
+        </li>
+        <li class="talk-entry">
+          <time class="talk-date" datetime="2025-09-12">2025.09</time>
+          <div class="talk-details">
+            <h3 class="talk-title">Tibetan Language Processing &amp; Modeling</h3>
+            <p class="talk-meta"><span>Georgia Institute of Technology &bull; Atlanta, GA, USA</span></p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================== 学术服务 ================== -->
+    <section class="section-card" aria-labelledby="service">
+      <h2 class="section-title" id="service">Academic Service</h2>
+      <dl class="service-list">
+        <div class="service-row">
+          <dt>Chair / Co-Chair</dt>
+          <dd><ul class="service-years" role="list"><li><time datetime="2026">2026</time><span>IEEE PRAI, IEEE EMBC</span></li><li><time datetime="2025">2025</time><span>IEEE PRAI</span></li></ul></dd>
+        </div>
+        <div class="service-row">
+          <dt>Committee</dt>
+          <dd><ul class="service-years" role="list"><li><time datetime="2027">2027</time><span>AAAI</span></li><li><time datetime="2026">2026</time><span>AAAI, IEEE PRAI</span></li><li><time datetime="2025">2025</time><span>IEEE PRAI</span></li></ul></dd>
+        </div>
+        <div class="service-row">
+          <dt>Conference Reviewer</dt>
+          <dd><ul class="service-years" role="list"><li><time datetime="2027">2027</time><span>CVPR, ICME, AAAI, ICLR, NeurIPS, ICASSP</span></li><li><time datetime="2026">2026</time><span>CVPR, MICCAI, ICME, IEEE PRAI, AAAI, IEEE EMBC, NLPCC, ACML</span></li><li><time datetime="2025">2025</time><span>CVPR, MICCAI, ICME, IEEE PRAI, IEEE BIBE, ICONIP</span></li></ul></dd>
+        </div>
+        <div class="service-row">
+          <dt>Journal Reviewer</dt>
+          <dd>IEEE Journal of Biomedical and Health Informatics, IEEE Journal of Translational Engineering in Health and Medicine, American Journal of Diagnostic Imaging, Journal of Computer Sciences and Informatics, The Journal of Supercomputing, Digital Health, Frontiers in Radiology, Frontiers in Artificial Intelligence, Discover Applied Sciences</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ================== 个人兴趣 ================== -->
+    <section class="section-card" id="personal-interests-card" aria-labelledby="interests">
+      <h2 class="section-title" id="interests">Personal Interests</h2>
+      <div class="interests-container">
+        <dl class="interests-text interests-list">
+          <div class="interest-row"><dt>Anime</dt><dd>Dragon Ball Series</dd></div>
+          <div class="interest-row"><dt>Hobby</dt><dd>Skiing, Fitness, Off-Roading, Hunting, Traveling</dd></div>
+          <div class="interest-row"><dt>Motto</dt><dd lang="de">Ich werde das unvollendete Werk Jesu Christi vollenden.</dd></div>
+        </dl>
+        <div class="interests-photo"><img src="Other/rushrushrush.jpg" alt="A cartoon cat at a laptop surrounded by conference logos" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- ================= 页脚与访客地球 ================= -->
+    <footer class="footer">
+      <div class="map-container" role="group" aria-label="Visitor locations around the world">
+        <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=ALYiJYVJxtkt5p6RD2qZDfn7Q2mkFo-j1xGptloXuX8&amp;w=144"></script>
+      </div>
+      <div class="footer-content">
+        <div class="footer-note"><p class="footer-motto" lang="zh">我出生于边陲小城，便肩负着神圣而伟大的使命！</p></div>
+        <div class="footer-bottom">
+          <div class="footer-meta">
+            <span>&copy; 2026 Cheng Huang</span>
+            <span class="footer-updated">Last updated <time datetime="2026-12">Dec 2026</time></span>
+            <span>Site design adapted from <a href="https://infaaa.github.io/">Jinfa Huang</a></span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="research-viewfinder.js"></script>
+</body>
+</html>
